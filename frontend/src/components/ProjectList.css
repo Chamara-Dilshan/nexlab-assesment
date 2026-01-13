@@ -1,0 +1,176 @@
+.project-list-container {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.project-header h2 {
+    margin: 0;
+    color: #2d3748;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.project-count {
+    background: #edf2f7;
+    color: #4a5568;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.empty-icon {
+    font-size: 64px;
+    margin-bottom: 16px;
+    opacity: 0.5;
+}
+
+.empty-state p {
+    color: #4a5568;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+}
+
+.empty-state small {
+    color: #718096;
+    font-size: 14px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.project-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.project-table thead {
+    background: #f7fafc;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.project-table th {
+    padding: 14px 16px;
+    text-align: left;
+    font-weight: 700;
+    color: #4a5568;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.project-table td {
+    padding: 18px 16px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #2d3748;
+    font-size: 15px;
+}
+
+.project-table tbody tr {
+    transition: background 0.2s;
+}
+
+.project-table tbody tr:hover {
+    background: #f7fafc;
+}
+
+.project-name {
+    font-weight: 600;
+}
+
+.name-text {
+    display: inline-block;
+    max-width: 300px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.type-badge {
+    display: inline-block;
+    background: #edf2f7;
+    color: #4a5568;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.budget-cell {
+    font-family: 'Courier New', monospace;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.status-select {
+    padding: 8px 14px;
+    border: 2px solid;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.status-select:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.status-select:hover:not(:disabled) {
+    transform: translateY(-1px);
+}
+
+.status-pending {
+    background: #fed7d7;
+    color: #c53030;
+    border-color: #fc8181;
+}
+
+.status-ongoing {
+    background: #feebc8;
+    color: #c05621;
+    border-color: #f6ad55;
+}
+
+.status-completed {
+    background: #c6f6d5;
+    color: #22543d;
+    border-color: #68d391;
+}
+
+@media (max-width: 768px) {
+    .project-list-container {
+        padding: 20px;
+    }
+    
+    .project-table th,
+    .project-table td {
+        padding: 12px 8px;
+        font-size: 13px;
+    }
+    
+    .name-text {
+        max-width: 150px;
+    }
+}
